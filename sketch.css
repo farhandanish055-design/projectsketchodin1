@@ -1,0 +1,41 @@
+
+body {
+  background: green;
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+  height: 100vh;           /* supaya 100% tinggi viewport */
+  margin: 0;
+}
+
+.resizeBtn {
+padding: 10px 20px;
+  background-color: #4CAF50; /* green */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 20px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+
+
+#container {
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  width: 400px;
+  height: 400px;
+}
+
+.square {
+  border: 1px solid black;
+  padding: 1px;
+  margin: 1px;
+  
+}
+
+.hovered {
+  background-color: black;
+}
